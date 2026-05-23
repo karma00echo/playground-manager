@@ -1,0 +1,59 @@
+# ========================
+# 后端 Backend (Java/Maven)
+# ========================
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+!backend/.mvn/wrapper/maven-wrapper.properties
+backend/*.iml
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/HELP.md
+
+# 日志
+*.log
+logs/
+
+# 配置（含敏感信息，勿提交）
+backend/src/main/resources/application-prod.yml
+backend/src/main/resources/application-local.yml
+
+# ========================
+# 前端 Frontend (Node/Vite)
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/.DS_Store
+frontend/yarn-error.log
+frontend/yarn.lock
+package-lock.json
+
+# ========================
+# IDE / Editor
+# ========================
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+
+# ========================
+# 构建产物 Build Artifacts
+# ========================
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# ========================
+# 环境变量 / 密钥
+# ========================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
